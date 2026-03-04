@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Laurent Terrijn
+Serial entrepreneur, author, and builder. 15+ years of building businesses across Europe, Southeast Asia, and the Middle East.
+Currently COO at Ripple™, a personal branding agency for executives and leadership teams. Previously founded Vellum Strategy Group (Jakarta), Lumexa Ltd ($3M/year on Amazon, zero ad spend), and Terrijn Group.
+What I Write About
 
-<!--
-**Lolo-lfg/Lolo-lfg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Entrepreneurship & systems thinking
+Personal branding in the age of AI
+Discipline, leadership & the long game
 
-Here are some ideas to get you started:
+The Book
+📖 The Foundation: 30 Lessons That Matter — 30 timeless lessons on leading yourself, living intentionally, and winning the long game.
+Find Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 laurentterrijn.com
+💼 LinkedIn
+✍️ Medium · Substack
+🐦 X / Twitter
+🧵 Threads
