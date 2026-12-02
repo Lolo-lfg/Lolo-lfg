@@ -1,6 +1,6 @@
 Hi, I'm Laurent Terrijn
 Serial entrepreneur, author, and builder. 15+ years of building businesses across Europe, Southeast Asia, and the Middle East.
-Currently COO at Ripple™, a personal branding agency for executives and leadership teams. Previously founded Vellum Strategy Group (Jakarta), Lumexa Ltd ($3M/year on Amazon, zero ad spend), and Terrijn Group.
+Currently founder of Lumexa™ Branding, a personal brand engineering company. Previously founded Vellum Strategy Group (Jakarta, 2019 to 2025) and Terrijn Group (closed 2026).
 What I Write About
 
 Entrepreneurship & systems thinking
